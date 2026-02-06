@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Рассадка класса</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Class seating arrangements</h1>
+
+  <div class="controls">
+    <button id="btn-shuffle">🎲 Random seating</button>
+    <button id="btn-pick">👤 Select a student</button>
+    <button id="btn-pairs">👥 In pairs</button>
+    <button id="btn-triples">👥 In threes</button>
+    <button id="btn-reset">🔄 Reset</button>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- ЛЕВАЯ ЧАСТЬ: КАБИНЕТ -->
+  <section class="left">
+    <div class="board">Board</div>
+
+    <div class="teacher-zone">
+      <div class="teacher-item sink">🖥️</div>
+      <div class="teacher-item table">Demonstration table</div>
+  
+    </div>
+
+    <!-- ВОТ ТУТ РИСУЮТСЯ ПАРТЫ -->
+    <div id="classroom" class="classroom"></div>
+
+    <!-- ВОТ ТУТ ПОЯВЛЯЮТСЯ КРУГИ ГРУПП -->
+    <div id="groupsArea" class="groups-area"></div>
+  </section>
+
+  <!-- ПРАВАЯ ЧАСТЬ: СПИСОК -->
+  <aside class="right">
+    <h2>List of students</h2>
+
+    <textarea
+      id="studentsInput"
+      rows="12"
+      placeholder="Вставь список учеников, по одному в строке">
+    </textarea>
+
+    <div class="small-controls">
+      <button id="btn-save">💾 Save</button>
+      <button id="btn-clear">🧹 Clean</button>
+    </div>
+
+    <!-- Скрытый элемент: нужен для JS (выбор ученика) -->
+    <div id="pickedName" style="display:none;">—</div>
+  </aside>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
